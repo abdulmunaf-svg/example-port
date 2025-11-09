@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PORTFOLIO— Creative Designer</title>
+
+  <!-- Boxicons + Google Fonts -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">YOUR <span class="accent">NAME</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link btn-ghost">Contact</a>
+        <button id="nav-toggle" aria-label="Toggle menu" class="nav-toggle"><i class='bx bx-menu'></i></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <img src="Logo.png" alt="Munaf" class="hero-avatar" />
+          <h1>Hello, I'm <span class="accent">Your Name</span></h1>
+          <p class="sub">
+            Creative Designer & Web Developer — I design modern interfaces and brand visuals that people remember.
+          </p>
+          <div class="hero-ctas">
+            <a href="#work" class="btn-primary">View Work</a>
+            <a href="#contact" class="btn-outline">Hire Me</a>
+          </div>
+
+          <ul class="social">
+            <li><a href="#"><i class='bx bxl-behance'></i></a></li>
+            <li><a href="#"><i class='bx bxl-dribbble'></i></a></li>
+            <li><a href="#"><i class='bx bxl-instagram'></i></a></li>
+            <li><a href="#"><i class='bx bxl-linkedin-square'></i></a></li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <!-- layered glass art -->
+          <div class="glass glass-1"></div>
+          <div class="glass glass-2"></div>
+          <div class="glass glass-3"></div>
+          <svg class="shape-wave" viewBox="0 0 600 400" preserveAspectRatio="none">
+            <path d="M0,200 C150,300 450,100 600,200 L600 400 L0 400 Z"></path>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container section-grid">
+        <div class="about-card">
+          <h2>About Me</h2>
+          <p>
+            I’m a creative designer focused on UI, branding and motion. I blend clean visuals with functional UI — crafting digital products and identities that connect.
+          </p>
+          <ul class="skills">
+            <li>Brand Identity</li>
+            <li>UI / UX</li>
+            <li>Illustration</li>
+            <li>Motion Design</li>
+            <li>HTML / CSS / JS</li>
+          </ul>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <h3>120+</h3>
+            <p>Projects</p>
+          </div>
+          <div class="stat">
+            <h3>8</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat">
+            <h3>50+</h3>
+            <p>Happy Clients</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / PORTFOLIO -->
+    <section id="work" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected Work</h2>
+          <div class="filters">
+            <button class="filter active" data-filter="*">All</button>
+            <button class="filter" data-filter="branding">Branding</button>
+            <button class="filter" data-filter="ui">UI</button>
+            <button class="filter" data-filter="illustration">Illustration</button>
+          </div>
+        </div>
+
+        <div class="grid" id="projects">
+          <!-- card 1 -->
+          <article class="card" data-type="branding">
+            <figure>
+              <img src="images/project-1.jpg" alt="Project 1">
+              <figcaption>
+                <h3>Brand Redesign</h3>
+                <p>Identity & packaging for a boutique brand.</p>
+                <a href="#" class="link-more">View</a>
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- card 2 -->
+          <article class="card" data-type="ui">
+            <figure>
+              <img src="images/project-2.jpg" alt="Project 2">
+              <figcaption>
+                <h3>Dashboard UI</h3>
+                <p>Responsive analytics dashboard with microinteractions.</p>
+                <a href="#" class="link-more">View</a>
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- card 3 -->
+          <article class="card" data-type="illustration">
+            <figure>
+              <img src="images/project-3.jpg" alt="Project 3">
+              <figcaption>
+                <h3>Illustration Series</h3>
+                <p>Hand-drawn characters & editorial art.</p>
+                <a href="#" class="link-more">View</a>
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- more sample cards (duplicate / replace images as needed) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container section-grid">
+        <div class="service-card">
+          <i class='bx bx-palette service-icon'></i>
+          <h3>Branding</h3>
+          <p>Logo systems, visual language and packaging design.</p>
+        </div>
+        <div class="service-card">
+          <i class='bx bx-layer service-icon'></i>
+          <h3>UI / UX Design</h3>
+          <p>Interfaces that balance usability and visual delight.</p>
+        </div>
+        <div class="service-card">
+          <i class='bx bx-movie-play service-icon'></i>
+          <h3>Motion</h3>
+          <p>Micro interactions and animated product demos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="container contact-grid">
+        <div class="contact-left">
+          <h2>Let's build something great</h2>
+          <p>Available for freelance & full-time work. Tell me about your project.</p>
+
+          <ul class="contact-info">
+            <li><i class='bx bx-envelope'></i> gmail@example.com</li>
+            <li><i class='bx bx-phone'></i> +91 90000 00000</li>
+            <li><i class='bx bx-map'></i> Your City, Country</li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate >
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+          <input type="text" name="subject" placeholder="Subject" required>
+          <textarea name="message" placeholder="Message" rows="6" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Send Message</button>
+            <button type="reset" class="btn-outline">Reset</button>
+          </div>
+          <div id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Munaf F — Creative Designer</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
